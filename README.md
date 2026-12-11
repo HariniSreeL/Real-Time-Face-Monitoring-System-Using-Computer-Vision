@@ -1,4 +1,4 @@
-# AI-Based Examination Proctoring System – Face Monitoring Prototype
+# Real-Time Face Monitoring System Using Computer Vision
 
 ## Project scope
 This is an individual, standalone Python prototype inspired by the face-presence monitoring concept used in online examination proctoring. It detects faces from a webcam feed, displays the number of detected faces, shows a status message, and records status events in a CSV file.
@@ -17,9 +17,8 @@ This is an individual, standalone Python prototype inspired by the face-presence
 - Internet connection for the first-time package installation
 
 ## Setup (Windows PowerShell)
-1. Extract the ZIP file.
-2. Open the extracted `AI_Exam_Proctoring_Project` folder in VS Code.
-3. Open Terminal and create a virtual environment:
+1. Open the `AI_Exam_Proctoring_Project` folder in VS Code.
+2. Open Terminal and create a virtual environment:
 
    `py -m venv .venv`
 

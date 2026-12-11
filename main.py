@@ -1,5 +1,5 @@
 """
-AI-Based Examination Proctoring System
+Real-Time Face Monitoring System Using Computer Vision
 Standalone educational prototype: webcam face-presence monitoring.
 
 Features:
@@ -9,7 +9,6 @@ Features:
 - Event logging with timestamps
 - CSV session summary
 
-This is a prototype, not a production-grade proctoring or identity-verification system.
 """
 
 import csv
@@ -101,7 +100,7 @@ def main():
                 cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 1
             )
 
-            cv2.imshow("AI Exam Proctoring - Face Monitoring Prototype", frame)
+            cv2.imshow("Real-Time Face Monitoring System Using Computer Vision", frame)
             key = cv2.waitKey(1) & 0xFF
             if key in (ord("q"), 27):
                 break
